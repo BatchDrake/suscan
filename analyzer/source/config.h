@@ -27,7 +27,7 @@ extern "C" {
 #include <analyzer/device/spec.h>
 #include <sigutils/util/compat-time.h>
 #include <analyzer/serialize.h>
-#include <object.h>
+#include <util/object.h>
 
 #define SUSCAN_SOURCE_DEFAULT_NAME      "Default source"
 #define SUSCAN_SOURCE_DEFAULT_FREQ      433920000 /* 433 ISM */
